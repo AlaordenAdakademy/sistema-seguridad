@@ -10,7 +10,8 @@ import numpy as np
 
 # --- Configuración de Rutas y Modelos ---
 ruta_base = os.path.dirname(os.path.abspath(__file__))
-ruta_modelo = os.path.join(ruta_base, 'Modelo-security.pt')
+#ruta_modelo = os.path.join(ruta_base, 'Modelo-security.pt')
+ruta_modelo = os.path.join(ruta_base, 'ppe.pt')
 # Ruta del segundo modelo (Segmentación). Ajusta si el nombre del archivo es diferente.
 ruta_modelo_seg = os.path.join(ruta_base, 'yolo11n.pt') 
 
